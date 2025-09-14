@@ -1,4 +1,4 @@
-\# Cybersecurity Disclosure Timing Analysis
+Cybersecurity Disclosure Timing Analysis
 
 
 
@@ -6,7 +6,7 @@ Empirical analysis of how cybersecurity disclosure timing affects market reactio
 
 
 
-\## Project Overview
+Project Overview
 
 
 
@@ -14,7 +14,7 @@ This research extends the Myers-Majluf (1984) information asymmetry framework to
 
 
 
-\## Research Question
+Research Question
 
 
 
@@ -22,7 +22,7 @@ How does cybersecurity disclosure timing affect market reactions in communicatio
 
 
 
-\## Hypothesis
+Hypothesis
 
 
 
@@ -30,67 +30,69 @@ Immediate cybersecurity disclosure results in more negative short-term market re
 
 
 
-\## Data Sources
+Data Sources
 
 
 
-\- \*\*SEC EDGAR Database\*\*: 8-K filings, 10-K reports, proxy statements via Python API
+\- SEC EDGAR Database: 8-K filings, 10-K reports, proxy statements via Python API
 
-\- \*\*Yahoo Finance API\*\*: Stock price and trading volume data
+\- Yahoo Finance API: Stock price and trading volume data
 
-\- \*\*Privacy Rights Clearinghouse\*\*: Cybersecurity breach incident database
+\- Privacy Rights Clearinghouse: Cybersecurity breach incident database
 
 
 
-\## Methodology
+Methodology
 
 
 
 Event study analysis using cumulative abnormal returns (CAR) with governance quality interaction terms:
 
-CAR\_it = α + β₁(Immediate\_Disclosure\_it) + β₂(SOX\_Weakness\_it) +
-
-β₃(Restatement\_History\_it) + β₄(Firm\_Controls\_it) +
-
-β₅(Market\_Conditions\_t) + ε\_it
 
 
+CAR\_it = α + β₁(Immediate\_Disclosure\_it) + β₂(SOX\_Weakness\_it) + 
 
-\## Repository Structure
+&nbsp;        β₃(Restatement\_History\_it) + β₄(Firm\_Controls\_it) + 
+
+&nbsp;        β₅(Market\_Conditions\_t) + ε\_it
+
+
+
+Repository Structure
+
+
 
 TSpivey-Assignment-3/
 
-├── src/                    # Source code modules
+├── src/                    Source code modules
 
-│   ├── data\_collection/    # SEC API integration
+│   ├── data\_collection/    SEC API integration
 
-│   ├── analysis/          # Event study and regression
+│   ├── analysis/          Event study and regression
 
-│   ├── visualization/     # Dashboard and plotting
+│   ├── visualization/     Dashboard and plotting
 
-│   └── utils/            # Helper functions
+│   └── utils/            Helper functions
 
-├── data/                  # Data files (raw and processed)
+├── data/                  Data files (raw and processed)
 
-├── notebooks/             # Jupyter notebooks for analysis
+├── notebooks/             Jupyter notebooks for analysis
 
-├── tests/                 # Unit tests
+├── tests/                 Unit tests
 
-├── docs/                  # Project documentation
+├── docs/                  Project documentation
 
-├── dashboard/             # Streamlit application
+├── dashboard/             Streamlit application
 
-└── pyproject.toml        # Dependencies and configuration
+└── pyproject.toml        Dependencies and configuration
 
 
 
-\## Setup Instructions
+Setup Instructions
 
 
 
 1\. Clone the repository:
-
-```bash
 
 git clone https://github.com/ts2427/TSpivey-Assignment-3.git
 
@@ -98,45 +100,51 @@ cd TSpivey-Assignment-3
 
 
 
-Install dependencies using UV:
+2\. Install dependencies using UV:
+
+uv sync
 
 
 
-bashuv sync
+3\. Launch Jupyter for analysis:
+
+uv run jupyter notebook
 
 
-
-Launch Jupyter for analysis:
-
-
-
-bashuv run jupyter notebook
 
 Expected Outcomes
 
 
 
-Evidence that governance quality moderates disclosure timing penalties
+\- Evidence that governance quality moderates disclosure timing penalties
 
-Actionable insights for corporate disclosure strategies
+\- Actionable insights for corporate disclosure strategies  
 
-Policy recommendations for regulatory agencies
+\- Policy recommendations for regulatory agencies
 
-Framework for cybersecurity risk management
+\- Framework for cybersecurity risk management
 
 
 
 Author
 
+
+
 Timothy Spivey - ts2427@jagmail.southalabama.edu
 
-Course: Business Analytics Portfolio
 
-Institution: University of South Alabama
+
+Course: Business Analytics Portfolio  
+
+Institution: University of South Alabama  
 
 Project Timeline: September - December 2024
 
+
+
 License
+
+
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
